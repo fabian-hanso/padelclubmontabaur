@@ -6,7 +6,7 @@ import { ArrowUpRight, Instagram } from "./icons";
 
 export function Footer() {
   return (
-    <footer className="bg-ink pb-20 text-white sm:pb-0">
+    <footer className="bg-ink text-white">
       <div>
         <div className={`grid gap-12 py-16 lg:grid-cols-[1.4fr_1fr_1fr] lg:py-20 ${WRAP}`}>
           <div>

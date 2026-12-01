@@ -50,7 +50,7 @@ export default function Home() {
           preload
           placeholder="blur"
           sizes="100vw"
-          className="object-cover object-[60%_center]"
+          className="object-cover object-[40%_center] lg:object-center"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-ink/90 via-ink/55 to-ink/10" />
         <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-transparent to-ink/40" />
