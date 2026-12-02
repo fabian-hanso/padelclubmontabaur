@@ -86,7 +86,7 @@ export default function Home() {
         <div className={`relative ${WRAP}`}>
           <div className="flex flex-wrap items-center justify-between gap-4 border-t border-white/15 py-6">
             <a href="#intro" className="inline-flex items-center gap-3 text-sm text-white/80 hover:text-white">
-              Scroll Down
+              Mehr erfahren
               <span className="grid size-8 place-items-center rounded-full border border-white/30">
                 <ArrowDown className="size-4" />
               </span>
@@ -154,7 +154,7 @@ export default function Home() {
               sizes="(min-width: 768px) 33vw, 100vw"
               className="object-cover transition duration-700 group-hover:scale-105"
             />
-            <span className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-white/20 px-5 py-2.5 text-sm font-medium whitespace-nowrap text-white backdrop-blur-md">
+            <span className="absolute bottom-5 left-5 rounded-full bg-white/20 px-5 py-2.5 text-sm font-medium text-white backdrop-blur-md">
               Where People Play Together.
             </span>
           </div>
