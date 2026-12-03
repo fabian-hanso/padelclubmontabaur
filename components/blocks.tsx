@@ -10,7 +10,17 @@ import {
   ROUTE_URL,
   WRAP,
 } from "@/lib/site";
-import { ArrowUpRight, Check, Clock, Instagram, Mail, Pin, Plus, Tag } from "./icons";
+import {
+  ArrowUpRight,
+  Check,
+  Clock,
+  Instagram,
+  Mail,
+  Pin,
+  Plus,
+  Tag,
+} from "./icons";
+import { OpeningHours } from "./opening-hours";
 import { Eyebrow, PlaytomicButton, Section, SectionHeading } from "./ui";
 
 /* ---------- Booking ---------- */
@@ -22,7 +32,13 @@ const bookingPoints = [
   "Keine Mitgliedschaft nötig",
 ];
 
-function TimeBar({ children, className }: { children: ReactNode; className: string }) {
+function TimeBar({
+  children,
+  className,
+}: {
+  children: ReactNode;
+  className: string;
+}) {
   return (
     <div
       className={`flex h-11 items-center justify-center px-3 text-xs font-semibold whitespace-nowrap sm:text-sm ${className}`}
@@ -42,14 +58,33 @@ export function BookingCards() {
           viewBox="0 0 48 32"
           className="pointer-events-none absolute -right-16 -bottom-10 w-[26rem] text-white/[0.035]"
         >
-          <rect x="1.5" y="1.5" width="45" height="29" rx="2" fill="none" stroke="currentColor" strokeWidth="0.6" />
-          <path d="M24 1.5v29M11 1.5v29M37 1.5v29M11 16h26" fill="none" stroke="currentColor" strokeWidth="0.6" />
+          <rect
+            x="1.5"
+            y="1.5"
+            width="45"
+            height="29"
+            rx="2"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="0.6"
+          />
+          <path
+            d="M24 1.5v29M11 1.5v29M37 1.5v29M11 16h26"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="0.6"
+          />
         </svg>
         <div className="relative">
-          <span className="rounded-full bg-white px-3 py-1 text-xs font-bold tracking-wide text-ink">PLAYTOMIC</span>
-          <h3 className="mt-6 text-3xl font-semibold tracking-tight sm:text-4xl">Buchung über Playtomic</h3>
+          <span className="rounded-full bg-white px-3 py-1 text-xs font-bold tracking-wide text-ink">
+            PLAYTOMIC
+          </span>
+          <h3 className="mt-6 text-3xl font-semibold tracking-tight sm:text-4xl">
+            Buchung über Playtomic
+          </h3>
           <p className="mt-3 max-w-md text-white/70">
-            Buchung ausschließlich über Playtomic – aktuelle Preise und verfügbare Slots findest du dort in Echtzeit.
+            Buchung ausschließlich über Playtomic – aktuelle Preise und
+            verfügbare Slots findest du dort in Echtzeit.
           </p>
           <ul className="mt-8 grid gap-3 sm:grid-cols-2">
             {bookingPoints.map((p) => (
@@ -64,7 +99,9 @@ export function BookingCards() {
         </div>
         <div className="relative mt-10 flex flex-wrap items-center gap-x-6 gap-y-3">
           <PlaytomicButton>Jetzt buchen</PlaytomicButton>
-          <span className="text-sm text-white/50">Support vor Ort verfügbar</span>
+          <span className="text-sm text-white/50">
+            Support vor Ort verfügbar
+          </span>
         </div>
       </div>
 
@@ -92,7 +129,9 @@ export function BookingCards() {
           <div className="mt-6">
             <p className="text-sm font-semibold">Wochenende & Feiertage</p>
             <div className="mt-3 overflow-hidden rounded-full">
-              <TimeBar className="bg-brand text-white">Peak · ganztägig</TimeBar>
+              <TimeBar className="bg-brand text-white">
+                Peak · ganztägig
+              </TimeBar>
             </div>
           </div>
         </div>
@@ -105,7 +144,8 @@ export function BookingCards() {
           <div>
             <h3 className="text-xl font-semibold">Aktionen & Monatspass</h3>
             <p className="mt-2 text-ink/65">
-              Regelmäßige Aktionen, Events und Gutscheine. Monatspass verfügbar, Club-Mitgliedschaft in Planung.
+              Regelmäßige Aktionen, Events und Gutscheine. Monatspass verfügbar,
+              Club-Mitgliedschaft in Planung.
             </p>
           </div>
         </div>
@@ -119,12 +159,16 @@ export function BookingCards() {
 export function StatsRow({ title = "Der Club in Zahlen" }: { title?: string }) {
   return (
     <div className="text-center">
-      <h3 className="text-2xl font-medium tracking-tight sm:text-3xl">{title}</h3>
+      <h3 className="text-2xl font-medium tracking-tight sm:text-3xl">
+        {title}
+      </h3>
       <dl className="mt-10 grid grid-cols-2 gap-y-10 lg:grid-cols-4">
         {stats.map((s) => (
           <div key={s.label} className="flex flex-col-reverse">
             <dt className="mt-2 text-sm text-ink/60">{s.label}</dt>
-            <dd className="text-5xl font-semibold tracking-tight sm:text-6xl">{s.value}</dd>
+            <dd className="text-5xl font-semibold tracking-tight sm:text-6xl">
+              {s.value}
+            </dd>
           </div>
         ))}
       </dl>
@@ -146,10 +190,11 @@ export function FeaturesSection({ action }: { action?: ReactNode }) {
         </div>
         <div>
           <p className="text-white/65">
-            Neben 4 Double Courts und 2 Single Courts profitieren unsere Gäste von einer hervorragenden Erreichbarkeit
-            in Montabaur sowie der direkten Anbindung an Restaurant und Kegelbahn. Dadurch eignet sich der Club nicht
-            nur für das Feierabendmatch, sondern auch für längere Aufenthalte, Firmenevents oder gemeinsame Abende mit
-            Freunden.
+            Neben 4 Double Courts und 2 Single Courts profitieren unsere Gäste
+            von einer hervorragenden Erreichbarkeit in Montabaur sowie der
+            direkten Anbindung an Restaurant und Kegelbahn. Dadurch eignet sich
+            der Club nicht nur für das Feierabendmatch, sondern auch für längere
+            Aufenthalte, Firmenevents oder gemeinsame Abende mit Freunden.
           </p>
           {action && <div className="mt-6">{action}</div>}
         </div>
@@ -174,9 +219,17 @@ export function FeaturesSection({ action }: { action?: ReactNode }) {
 
 /* ---------- FAQ ---------- */
 
-export function FaqList({ items, dark = false }: { items: Faq[]; dark?: boolean }) {
+export function FaqList({
+  items,
+  dark = false,
+}: {
+  items: Faq[];
+  dark?: boolean;
+}) {
   return (
-    <div className={`divide-y border-y ${dark ? "divide-white/10 border-white/10" : "divide-ink/10 border-ink/10"}`}>
+    <div
+      className={`divide-y border-y ${dark ? "divide-white/10 border-white/10" : "divide-ink/10 border-ink/10"}`}
+    >
       {items.map((f) => (
         <details key={f.q} className="group py-1">
           <summary className="flex cursor-pointer items-center justify-between gap-6 py-5 text-lg font-medium transition hover:text-brand">
@@ -189,7 +242,11 @@ export function FaqList({ items, dark = false }: { items: Faq[]; dark?: boolean 
               <Plus className="size-4" />
             </span>
           </summary>
-          <div className={`pr-14 pb-6 ${dark ? "text-white/65 [&_a]:text-brand-light" : "text-ink/70"}`}>{f.a}</div>
+          <div
+            className={`pr-14 pb-6 ${dark ? "text-white/65 [&_a]:text-brand-light" : "text-ink/70"}`}
+          >
+            {f.a}
+          </div>
         </details>
       ))}
     </div>
@@ -231,10 +288,13 @@ export function ContactCards() {
     <div className="grid gap-4 lg:grid-cols-2">
       <div className="rounded-3xl bg-white p-8 sm:p-12">
         <Eyebrow>Kontakt</Eyebrow>
-        <h2 className="mt-6 text-4xl leading-tight font-medium tracking-tight">Fragen? Schreib uns.</h2>
+        <h2 className="mt-6 text-4xl leading-tight font-medium tracking-tight">
+          Fragen? Schreib uns.
+        </h2>
         <p className="mt-4 text-ink/70">
-          Du hast Fragen zum Padel Club Montabaur, zur Halle, zu Sponsoring oder zu allgemeinen Themen? Dann melde dich
-          gerne. Für Courtbuchungen nutze bitte direkt {playtomicLink}.
+          Du hast Fragen zum Padel Club Montabaur, zur Halle, zu Sponsoring oder
+          zu allgemeinen Themen? Dann melde dich gerne. Für Courtbuchungen nutze
+          bitte direkt {playtomicLink}.
         </p>
         <div className="mt-8 space-y-3">
           <ContactRow
@@ -266,17 +326,31 @@ export function ContactCards() {
           className="pointer-events-none absolute inset-0 size-full text-white/[0.07]"
           preserveAspectRatio="xMidYMid slice"
         >
-          <rect x="40" y="30" width="320" height="240" fill="none" stroke="currentColor" strokeWidth="3" />
-          <path d="M200 30v240M100 30v240M300 30v240M100 150h200" stroke="currentColor" strokeWidth="3" />
+          <rect
+            x="40"
+            y="30"
+            width="320"
+            height="240"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="3"
+          />
+          <path
+            d="M200 30v240M100 30v240M300 30v240M100 150h200"
+            stroke="currentColor"
+            strokeWidth="3"
+          />
         </svg>
         <div className="relative">
           <span className="inline-flex items-center gap-2 rounded-full border border-white/30 px-3.5 py-1.5 text-xs font-medium">
             Anfahrt
           </span>
-          <h2 className="mt-6 text-4xl leading-tight font-medium tracking-tight">So findest du uns.</h2>
+          <h2 className="mt-6 text-4xl leading-tight font-medium tracking-tight">
+            So findest du uns.
+          </h2>
           <p className="mt-4 max-w-md text-white/80">
-            Gut mit dem Auto erreichbar, Parkplätze direkt am Gebäude. Über die A3 und den ICE-Bahnhof Montabaur bist du
-            schnell bei uns.
+            Gut mit dem Auto erreichbar, Parkplätze direkt am Gebäude. Über die
+            A3 und den ICE-Bahnhof Montabaur bist du schnell bei uns.
           </p>
         </div>
         <div className="relative mt-10">
@@ -300,6 +374,8 @@ export function ContactCards() {
           </p>
         </div>
       </div>
+
+      <OpeningHours />
     </div>
   );
 }
@@ -312,9 +388,10 @@ export function NewsletterSection() {
       <div className="grid gap-10 lg:grid-cols-2 lg:gap-20">
         <div>
           <SectionHeading eyebrow="Newsletter" title="Bleib auf dem Laufenden.">
-            Keine Events, Aktionen oder Neuigkeiten rund um den Padel Club Montabaur mehr verpassen. Wir informieren
-            dich über neue Termine, besondere Aktionen, Community-Events, Sponsoren-News und alles, was in der Halle
-            passiert.
+            Keine Events, Aktionen oder Neuigkeiten rund um den Padel Club
+            Montabaur mehr verpassen. Wir informieren dich über neue Termine,
+            besondere Aktionen, Community-Events, Sponsoren-News und alles, was
+            in der Halle passiert.
           </SectionHeading>
           <ul className="mt-8 space-y-3 text-sm text-ink/65">
             {[
@@ -358,13 +435,38 @@ export function BookingCta({
         viewBox="0 0 200 200"
         className="pointer-events-none absolute -top-24 -right-10 size-[30rem] text-white/10 lg:right-0"
       >
-        <circle cx="100" cy="100" r="98" fill="none" stroke="currentColor" strokeWidth="2" />
-        <circle cx="100" cy="100" r="70" fill="none" stroke="currentColor" strokeWidth="2" />
-        <circle cx="100" cy="100" r="42" fill="none" stroke="currentColor" strokeWidth="2" />
+        <circle
+          cx="100"
+          cy="100"
+          r="98"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2"
+        />
+        <circle
+          cx="100"
+          cy="100"
+          r="70"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2"
+        />
+        <circle
+          cx="100"
+          cy="100"
+          r="42"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2"
+        />
       </svg>
-      <div className={`relative grid gap-8 py-16 lg:grid-cols-[1.4fr_1fr] lg:items-center lg:py-20 ${WRAP}`}>
+      <div
+        className={`relative grid gap-8 py-16 lg:grid-cols-[1.4fr_1fr] lg:items-center lg:py-20 ${WRAP}`}
+      >
         <div>
-          <h2 className="text-4xl leading-tight font-medium tracking-tight sm:text-5xl">{title}</h2>
+          <h2 className="text-4xl leading-tight font-medium tracking-tight sm:text-5xl">
+            {title}
+          </h2>
           <p className="mt-4 max-w-xl text-white/85">{text}</p>
         </div>
         <div className="lg:justify-self-end">

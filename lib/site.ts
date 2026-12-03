@@ -20,3 +20,21 @@ export const NAV = [
 
 /** Shared content container: full-width sections, content aligned on one grid. */
 export const WRAP = "mx-auto w-full max-w-[1440px] px-5 sm:px-10 lg:px-16";
+
+/**
+ * Opening hours (Europe/Berlin), Monday first. Times in minutes after midnight;
+ * `null` = closed all day. Source: Playtomic club page.
+ */
+export const OPENING_HOURS: {
+  day: string;
+  short: string;
+  hours: [open: number, close: number] | null;
+}[] = [
+  { day: "Montag", short: "Mo", hours: [8 * 60, 24 * 60] },
+  { day: "Dienstag", short: "Di", hours: [8 * 60, 24 * 60] },
+  { day: "Mittwoch", short: "Mi", hours: [8 * 60, 24 * 60] },
+  { day: "Donnerstag", short: "Do", hours: [8 * 60, 24 * 60] },
+  { day: "Freitag", short: "Fr", hours: [8 * 60, 24 * 60] },
+  { day: "Samstag", short: "Sa", hours: [8 * 60, 24 * 60] },
+  { day: "Sonntag", short: "So", hours: [8 * 60, 24 * 60] },
+];
